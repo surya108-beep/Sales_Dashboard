@@ -1,5 +1,5 @@
 # Sales_Dashboard
-Interactive Power BI dashboard and data analysis report on [Topic/Dataset, e.g., Sales Performance], featuring multi-visual layouts, dynamic filtering, and structured data modeling.
+Interactive Power BI dashboard and data analysis report on Topic/Dataset, e.g., Sales Performance, featuring multi-visual layouts, dynamic filtering, and structured data modeling.
 
 
 Sales Dashboard — Power BI Report
@@ -11,6 +11,6 @@ Interactive Report Canvas: Multi-visual Power BI report page (Report/definition/
 
 Embedded Data Model: Includes an integrated DataModel and report theme configuration (Fluent2 styling) for consistent visual hierarchy and interactivity.
 
-Actionable Insights: Built to highlight patterns, comparisons, and summaries across [key dimensions, e.g., time periods, categories, regions, or segments].
+Actionable Insights: Built to highlight patterns, comparisons, and summaries across key dimensions, e.g., time periods, categories, regions, or segments.
 
 Tools Used: Microsoft Power BI (.pbix, Data Modeling, Interactive Visuals & Report Formatting)
